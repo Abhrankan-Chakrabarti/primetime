@@ -1,0 +1,17 @@
+[project]
+name = "primetime"
+version = "1.0.0"
+description = "Fast prime number toolkit CLI"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Abhrankan Chakrabarti"}]
+requires-python = ">=3.8"
+keywords = ["prime", "sieve", "math", "cryptography", "cli"]
+
+[project.scripts]
+primetime = "primetime:main"
+ptgen = "primetime:main"
+pttest = "primetime:main"
+
+[tool.setuptools.packages.find]
+include = ["primetime*"]
